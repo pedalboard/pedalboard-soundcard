@@ -97,4 +97,3 @@ eeprom: overlay ## Build EEPROM image (settings + overlay)
 
 flash-eeprom: eeprom ## Flash EEPROM image to the HAT (requires I2C access to the HAT EEPROM)
 	cd eeprom && sudo eepflash.sh -w -f=pedalboard-soundcard.eep -t=24c32
-
