@@ -133,6 +133,8 @@
 			(outputdirectory "meta/")
 		)
 	)
+	(property "GIT_HASH" "7d594cbc")
+	(property "REVISION" "dev")
 	(footprint "pedalboard-soundcard:RPi_Hat_Mounting_Hole"
 		(locked yes)
 		(layer "F.Cu")

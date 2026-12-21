@@ -1,6 +1,6 @@
 $HEADER
 GENCAD 1.4
-USER "KiCad 10.0.1-10.0.1~ubuntu25.10.1"
+USER "KiCad 10.0.9-10.0.9~ubuntu26.04.1"
 DRAWING "/__w/pedalboard-soundcard/pedalboard-soundcard/pedalboard-soundcard.kicad_pcb"
 REVISION "1.0.1-RC 2024-10-16"
 UNITS INCH
@@ -1622,15 +1622,15 @@ PART "10u"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_0"
-PART "2n2"
+PART "100n"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_1"
-PART "10u"
+PART "100n"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Capacitor_SMD:C_0805_2012Metric_2"
-PART "1u"
+PART "10n_film"
 PACKAGE "Capacitor_SMD:C_0805_2012Metric"
 
 DEVICE "DEV_Connector_Audio:Jack_3.5mm_CUI_SJ1-3525N_Horizontal"
@@ -1690,11 +1690,11 @@ PART "AT24CS01-STUM"
 PACKAGE "Package_TO_SOT_SMD:SOT-23-5"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric"
-PART "100R"
+PART "3K9"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_0"
-PART "470R"
+PART "100R"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_1"
@@ -1702,7 +1702,7 @@ PART "100R"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Resistor_SMD:R_0805_2012Metric_2"
-PART "10K"
+PART "100K"
 PACKAGE "Resistor_SMD:R_0805_2012Metric"
 
 DEVICE "DEV_Symbol:OSHW-Logo_5.7x6mm_SilkScreen"
