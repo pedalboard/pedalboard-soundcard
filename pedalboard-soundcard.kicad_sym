@@ -6,7 +6,7 @@
     (property "Value" "22.5792Mhz" (at 7.62 -3.81 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm" (at 2.54 -8.89 0)
+    (property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm" (at 2.54 -8.89 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "https://abracon.com/Oscillators/ASCO.pdf" (at -5.715 3.175 0)
