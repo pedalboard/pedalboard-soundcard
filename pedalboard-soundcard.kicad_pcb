@@ -18087,7 +18087,7 @@
 				)
 			)
 		)
-		(property "Value" "AT24CS01-STUM"
+		(property "Value" "AT24CS32-STUM"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "66cfc3e5-4429-4728-8875-025c55bd9a48")
@@ -18098,7 +18098,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/AT24C01C-AT24C02C-I2C-Compatible-Two-Wire-Serial-EEPROM-1Kbit-2Kbit-20006111A.pdf"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -18122,7 +18122,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24C01C-STUM-T/3903763"
+		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS32-STUM-T/4292103"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

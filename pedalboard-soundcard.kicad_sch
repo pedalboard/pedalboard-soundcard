@@ -656,7 +656,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Memory_EEPROM:AT24CS01-STUM"
+		(symbol "Memory_EEPROM:AT24CS32-STUM"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -672,7 +672,7 @@
 					)
 				)
 			)
-			(property "Value" "AT24CS01-STUM"
+			(property "Value" "AT24CS32-STUM"
 				(at 2.54 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -694,7 +694,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8815-SEEPROM-AT24CS01-02-Datasheet.pdf"
+			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -705,7 +705,7 @@
 					)
 				)
 			)
-			(property "Description" "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5"
+			(property "Description" "I2C Serial EEPROM, 32Kb (4096x8) with Unique Serial Number, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -738,7 +738,7 @@
 					)
 				)
 			)
-			(symbol "AT24CS01-STUM_1_1"
+			(symbol "AT24CS32-STUM_1_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -7449,7 +7449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Memory_EEPROM:AT24CS01-STUM")
+		(lib_id "Memory_EEPROM:AT24CS32-STUM")
 		(at 44.45 120.65 0)
 		(unit 1)
 		(body_style 1)
@@ -7470,7 +7470,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AT24CS01-STUM"
+		(property "Value" "AT24CS32-STUM"
 			(at 29.21 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7492,7 +7492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/AT24C01C-AT24C02C-I2C-Compatible-Two-Wire-Serial-EEPROM-1Kbit-2Kbit-20006111A.pdf"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf"
 			(at 44.45 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7514,7 +7514,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24C01C-STUM-T/3903763"
+		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS32-STUM-T/4292103"
 			(at 44.45 120.65 0)
 			(hide yes)
 			(show_name no)

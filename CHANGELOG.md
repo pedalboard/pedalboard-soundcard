@@ -3,9 +3,12 @@
 ## TODO
 
 - Mic bias support
-- Improve XTAL footprint
-- EEPROM size (32k)
 - Too much solder paste on small pads
+
+## Unreleased
+
+- X1, X2: footprint for the Kyocera KC2016Z oscillators (2.0 x 1.6 mm)
+- U1: larger EEPROM (AT24CS32, 4 KB), so that the device tree overlay fits
 
 ## 1.0.2 - KiCad 10 migration - 2026/04/22
 
