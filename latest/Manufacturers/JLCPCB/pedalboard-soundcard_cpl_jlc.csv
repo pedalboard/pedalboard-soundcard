@@ -71,5 +71,5 @@ Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 "U4","PCM1863DBT","TSSOP-30_4.4x7.8mm_P0.5mm",65.1000,-81.2500,90.0000,top
 "U5","NCP163","SOT-23-5",99.3000,-83.1250,90.0000,top
 "U6","PCM5242RHBR","HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias",94.2500,-91.7770,90.0000,top
-"X1","22.5792M","Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm",81.7500,-74.0500,90.0000,top
-"X2","24.576M","Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm",87.9750,-74.1000,90.0000,top
+"X1","22.5792M","Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm",81.7500,-74.0500,90.0000,top
+"X2","24.576M","Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm",87.9750,-74.1000,90.0000,top

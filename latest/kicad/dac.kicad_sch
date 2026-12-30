@@ -1451,7 +1451,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm"
+			(property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm"
 				(at 2.54 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5549,7 +5549,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm"
+		(property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm"
 			(at 217.17 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8830,7 +8830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm"
+		(property "Footprint" "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm"
 			(at 217.17 90.17 0)
 			(hide yes)
 			(show_name no)

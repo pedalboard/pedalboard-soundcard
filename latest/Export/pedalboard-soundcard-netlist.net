@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-soundcard/pedalboard-soundcard/pedalboard-soundcard.kicad_sch")
-		(date "2026-12-21T20:26:18")
+		(date "2026-12-30T23:07:06")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "7d594cbc")
+			(name "GIT_HASH") "78c79f9b")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 7d594cbc")
+					(value "git hash: 78c79f9b")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 7d594cbc")
+					(value "git hash: 78c79f9b")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 7d594cbc")
+					(value "git hash: 78c79f9b")
 				)
 				(comment
 					(number "4")
@@ -3954,13 +3954,13 @@
 		(comp
 			(ref "X1")
 			(value "22.5792M")
-			(footprint "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm")
+			(footprint "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm")
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Kyocera%20International/Z_Series_X_Type.pdf")
 			(fields
 				(field
 					(name "Supplier") "https://www.digikey.ch/en/products/detail/kyocera-avx/KC2016Z22-5792C1KX00/11610237")
 				(field
-					(name "Footprint") "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm")
+					(name "Footprint") "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm")
 				(field
 					(name "Datasheet") "https://media.digikey.com/pdf/Data%20Sheets/Kyocera%20International/Z_Series_X_Type.pdf")
 				(field
@@ -4016,13 +4016,13 @@
 		(comp
 			(ref "X2")
 			(value "24.576M")
-			(footprint "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm")
+			(footprint "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm")
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Kyocera%20International/Z_Series_X_Type.pdf")
 			(fields
 				(field
 					(name "Supplier") "https://www.digikey.ch/en/products/detail/kyocera-avx/KC2016Z24-5760C1KX00/11610181")
 				(field
-					(name "Footprint") "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm")
+					(name "Footprint") "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm")
 				(field
 					(name "Datasheet") "https://media.digikey.com/pdf/Data%20Sheets/Kyocera%20International/Z_Series_X_Type.pdf")
 				(field
@@ -6339,7 +6339,7 @@
 				(field
 					(name "Value") "22.5792Mhz")
 				(field
-					(name "Footprint") "pedalboard-soundcard:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm")
+					(name "Footprint") "pedalboard-soundcard:Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm")
 				(field
 					(name "Datasheet") "https://abracon.com/Oscillators/ASCO.pdf")
 				(field
