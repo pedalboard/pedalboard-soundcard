@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-soundcard/pedalboard-soundcard/pedalboard-soundcard.kicad_sch")
-		(date "2026-12-30T23:07:06")
+		(date "2026-12-30T23:11:52")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "78c79f9b")
+			(name "GIT_HASH") "a9c741d9")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 78c79f9b")
+					(value "git hash: a9c741d9")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 78c79f9b")
+					(value "git hash: a9c741d9")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 78c79f9b")
+					(value "git hash: a9c741d9")
 				)
 				(comment
 					(number "4")
@@ -1703,28 +1703,28 @@
 		)
 		(comp
 			(ref "U1")
-			(value "AT24CS01-STUM")
+			(value "AT24CS32-STUM")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
-			(datasheet "https://ww1.microchip.com/downloads/en/DeviceDoc/AT24C01C-AT24C02C-I2C-Compatible-Two-Wire-Serial-EEPROM-1Kbit-2Kbit-20006111A.pdf")
+			(datasheet "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/microchip-technology/AT24C01C-STUM-T/3903763")
+					(name "Supplier") "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS32-STUM-T/4292103")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
-					(name "Datasheet") "https://ww1.microchip.com/downloads/en/DeviceDoc/AT24C01C-AT24C02C-I2C-Compatible-Two-Wire-Serial-EEPROM-1Kbit-2Kbit-20006111A.pdf")
+					(name "Datasheet") "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf")
 				(field
 					(name "Description")
 				)
 			)
 			(libsource
 				(lib "Memory_EEPROM")
-				(part "AT24CS01-STUM")
-				(description "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5")
+				(part "AT24CS32-STUM")
+				(description "I2C Serial EEPROM, 32Kb (4096x8) with Unique Serial Number, SOT-23-5")
 			)
 			(property
 				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/microchip-technology/AT24C01C-STUM-T/3903763")
+				(value "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS32-STUM-T/4292103")
 			)
 			(property
 				(name "Sheetname")
@@ -6214,9 +6214,9 @@
 		)
 		(libpart
 			(lib "Memory_EEPROM")
-			(part "AT24CS01-STUM")
-			(description "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5")
-			(docs "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8815-SEEPROM-AT24CS01-02-Datasheet.pdf")
+			(part "AT24CS32-STUM")
+			(description "I2C Serial EEPROM, 32Kb (4096x8) with Unique Serial Number, SOT-23-5")
+			(docs "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf")
 			(footprints
 				(fp "SOT?23*")
 			)
@@ -6224,13 +6224,13 @@
 				(field
 					(name "Reference") "U")
 				(field
-					(name "Value") "AT24CS01-STUM")
+					(name "Value") "AT24CS32-STUM")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
-					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8815-SEEPROM-AT24CS01-02-Datasheet.pdf")
+					(name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf")
 				(field
-					(name "Description") "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5")
+					(name "Description") "I2C Serial EEPROM, 32Kb (4096x8) with Unique Serial Number, SOT-23-5")
 			)
 			(pins
 				(pin
