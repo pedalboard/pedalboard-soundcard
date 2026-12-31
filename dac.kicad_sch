@@ -4454,6 +4454,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-010"
+			(at 71.12 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5ecbd330-8ab7-48df-b523-57ef72cb1d74")
 		)
@@ -4542,6 +4553,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 48.26 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 48.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4727,6 +4749,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-010"
+			(at 99.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "133bfae3-b200-4f29-9495-6ba48c2a942d")
 		)
@@ -4813,6 +4846,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
+			(at 187.96 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-009"
 			(at 187.96 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4911,6 +4955,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300"
+			(at 77.47 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-011"
 			(at 77.47 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5105,6 +5160,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-002"
+			(at 165.1 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4dbcf58c-4baf-4f7d-a53d-b75edbbd489c")
 		)
@@ -5193,6 +5259,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 90.17 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 90.17 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5301,6 +5378,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-001"
+			(at 85.09 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62f91f16-9114-466f-9245-20629c03989d")
 		)
@@ -5386,7 +5474,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
+			(at 128.27 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-002"
 			(at 128.27 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5495,6 +5594,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-012"
+			(at 71.12 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "302c554d-4e01-43b1-a6b0-8a9a61e63299")
 		)
@@ -5583,6 +5693,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/kyocera-avx/KC2016Z24-5760C1KX00/11610181"
+			(at 214.63 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "Y-006"
 			(at 214.63 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5695,6 +5816,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-009"
+			(at 187.96 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ffbb64ba-06cb-4114-8fe7-222b130e8dfc")
 		)
@@ -5783,6 +5915,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300"
+			(at 46.99 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-011"
 			(at 46.99 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5973,6 +6116,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-012"
+			(at 46.99 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "124a7751-324a-4119-a38e-56b94fcabf5b")
 		)
@@ -6061,6 +6215,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
+			(at 238.76 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-001"
 			(at 238.76 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6339,7 +6504,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
+			(at 199.39 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-002"
 			(at 199.39 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6682,6 +6858,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+			(at 60.96 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-010"
 			(at 60.96 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -7189,6 +7376,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-010"
+			(at 96.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b9c24261-5cfc-4378-a86e-f03f8e58924b")
 		)
@@ -7277,6 +7475,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+			(at 81.28 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-010"
 			(at 81.28 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7628,6 +7837,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-009"
+			(at 163.83 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f3a2a030-54ce-4f2d-ab49-f986829a8f33")
 		)
@@ -7804,6 +8024,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-009"
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cd31798a-4ea9-410e-b2e0-02e09caa1b0c")
 		)
@@ -7889,6 +8120,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/PCM5242RHBR/6571831"
+			(at 102.87 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "U-017"
 			(at 102.87 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8090,6 +8332,17 @@
 				)
 			)
 		)
+		(property "IPN" "R-011"
+			(at 53.34 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9b5f88c3-130c-407e-ab3c-8c5ce4aca286")
 		)
@@ -8120,7 +8373,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c4cca5b2-e632-43af-b27a-67589f3cdff0")
 		(property "Reference" "J2"
@@ -8176,7 +8429,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/te-connectivity-amp-connectors/5-534206-3/1093005"
+		(property "Supplier" ""
+			(at 130.81 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "No socket: soldered to the pin header of the main board"
 			(at 130.81 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -8359,6 +8623,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300"
+			(at 71.12 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-011"
 			(at 71.12 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8687,7 +8962,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
+			(at 199.39 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-002"
 			(at 199.39 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8874,6 +9160,17 @@
 				)
 			)
 		)
+		(property "IPN" "Y-005"
+			(at 214.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2e5cc4dd-36a2-474c-a805-a2fdd2776fc1")
 		)
@@ -8968,6 +9265,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B222KBANNNC/3886829"
+			(at 77.47 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-012"
 			(at 77.47 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9140,7 +9448,18 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676"
+		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
+			(at 176.53 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-002"
 			(at 176.53 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9239,6 +9558,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B222KBANNNC/3886829"
+			(at 53.34 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-012"
 			(at 53.34 151.13 0)
 			(hide yes)
 			(show_name no)
