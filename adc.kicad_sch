@@ -6828,7 +6828,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1666628-32df-4688-a0d7-d4f3e3e98799")
 		(property "Reference" "J3"
@@ -6884,7 +6884,18 @@
 				)
 			)
 		)
-		(property "Notes" "No socket: soldered to the pin header of the main board"
+		(property "Notes" "Pin header between the two boards, soldered to both"
+			(at 238.76 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-019"
 			(at 238.76 123.19 0)
 			(hide yes)
 			(show_name no)

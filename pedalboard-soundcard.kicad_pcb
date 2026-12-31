@@ -762,11 +762,23 @@
 				)
 			)
 		)
-		(property "Notes" "No socket: soldered to the pin header of the main board"
+		(property "Notes" "Pin header between the two boards, soldered to both"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "76169457-0639-535e-abc4-594eb73222d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "J-020"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c956bef4-5955-500f-8c3d-bb359732041c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -786,7 +798,7 @@
 				)
 			)
 		)
-		(attr through_hole dnp)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.27 -25.68)
@@ -18577,7 +18589,7 @@
 				)
 			)
 		)
-		(property "Notes" "No socket: soldered to the pin header of the main board"
+		(property "Notes" "Pin header between the two boards, soldered to both"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -18590,6 +18602,18 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property "IPN" "J-019"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "405cd09b-a2b1-5741-94dd-e291d3cabb99")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/b1666628-32df-4688-a0d7-d4f3e3e98799")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -18599,7 +18623,7 @@
 				(pins "1" "3" "5" "2" "4" "6")
 			)
 		)
-		(attr through_hole dnp)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.27 1.33)
@@ -18917,7 +18941,7 @@
 				)
 			)
 		)
-		(property "Notes" "No socket: soldered to the pin header of the main board"
+		(property "Notes" "Pin header between the two boards, soldered to both"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -18930,6 +18954,18 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property "IPN" "J-019"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1127b6a-bee4-584a-9c8d-e04e1fd74c73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/c4cca5b2-e632-43af-b27a-67589f3cdff0")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -18939,7 +18975,7 @@
 				(pins "1" "3" "5" "2" "4" "6")
 			)
 		)
-		(attr through_hole dnp)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 1.33)

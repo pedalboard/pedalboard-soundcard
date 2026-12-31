@@ -8120,7 +8120,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4cca5b2-e632-43af-b27a-67589f3cdff0")
 		(property "Reference" "J2"
@@ -8176,7 +8176,18 @@
 				)
 			)
 		)
-		(property "Notes" "No socket: soldered to the pin header of the main board"
+		(property "Notes" "Pin header between the two boards, soldered to both"
+			(at 130.81 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-019"
 			(at 130.81 158.75 0)
 			(hide yes)
 			(show_name no)

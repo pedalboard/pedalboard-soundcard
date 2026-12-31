@@ -7694,7 +7694,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "ee93b2e1-d744-462d-b9e2-39711dac4bf5")
 		(property "Reference" "J1"
 			(at 48.26 20.32 0)
@@ -7748,7 +7748,18 @@
 				)
 			)
 		)
-		(property "Notes" "No socket: soldered to the pin header of the main board"
+		(property "Notes" "Pin header between the two boards, soldered to both"
+			(at 29.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "J-020"
 			(at 29.21 26.67 0)
 			(hide yes)
 			(show_name no)
