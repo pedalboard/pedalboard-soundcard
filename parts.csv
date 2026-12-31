@@ -1,0 +1,20 @@
+IPN,Qty,References,Value,Manufacturer,Manufacturer part number,Description,Supplier,Supplier link
+C-001,9,C1 C11 C14 C16 C19 C20 C28 C29 C32,100n,Samsung Electro-Mechanics,CL21B104KBCNNNC,0.1 µF ±10% 50V Ceramic Capacitor X7R 0805 (2012 Metric),DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661
+C-003,11,C2 C3 C4 C5 C6 C7 C8 C9 C10 C12 C15,10u,Samsung Electro-Mechanics,CL21A106KAYNNNE,10 µF ±10% 25V Ceramic Capacitor X5R 0805 (2012 Metric),DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549
+C-010,8,C13 C17 C18 C23 C24 C27 C30 C31,1u,Samsung Electro-Mechanics,CL21B105KAFNNNE,CAP CER 1UF 25V X7R 0805,DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724
+C-012,4,C21 C22 C25 C26,2n2,Samsung Electro-Mechanics,CL21B222KBANNNC,CAP CER 2200PF 50V X7R 0805,DigiKey,https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21B222KBANNNC/3886829
+C-021,2,C33 C34,10n_film,Panasonic Electronic Components,ECH-U1C103JX5,CAP FILM 10000PF 5% 16VDC 0805,DigiKey,https://www.digikey.ch/en/products/detail/panasonic-electronic-components/ECH-U1C103JX5/353645
+D-002,2,D1 D2,LED_R,Harvatek Corporation,B1701URO-20D000114U1930,LED RED DIFFUSED 0805 SMD,DigiKey,https://www.digikey.ch/en/products/detail/harvatek-corporation/B1701URO-20D000114U1930/16671739
+J-019,2,J2 J3,Conn_02x03_Odd_Even,Würth Elektronik,61300621121,"Pin header 2x3, 2.54 mm, vertical, THT, 6 mm pins",DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/61300621121/4846835
+J-020,1,J1,RPi_GPIO,Würth Elektronik,61304021121,CONN HEADER VERT 40POS 2.54MM,DigiKey,https://www.digikey.ch/en/products/detail/würth-elektronik/61304021121/4846886
+R-002,5,R1 R20 R23 R24 R25,10K,Stackpole Electronics Inc,RNCP0805FTD10K0,"10 kOhms ±1% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Anti-Sulfur Thin Film",DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262
+R-004,4,R4 R9 R11 R13,100K,Stackpole Electronics Inc,RMCF0805FG100K,"100 kOhms ±1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thick Film",DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FG100K/1712614
+R-009,10,R2 R3 R8 R12 R14 R15 R21 R22 R26 R27,100R,Stackpole Electronics Inc,RMCF0805FT100R,RES 100 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711
+R-011,4,R16 R17 R18 R19,470R,Stackpole Electronics Inc,RMCF0805FT470R,RES 470 OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300
+R-012,3,R5 R6 R7,3K9,Stackpole Electronics Inc,RMCF0805FT3K90,RES 3.9K OHM 1% 1/8W 0805,DigiKey,https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599
+U-016,3,U2 U3 U5,NCP163,onsemi,NCP163ASN330T1G,IC REG LINEAR 3.3V 250MA SOT23-5,DigiKey,https://www.digikey.ch/en/products/detail/onsemi/NCP163ASN330T1G/9694661
+U-017,1,U6,PCM5242RHBR,Texas Instruments,PCM5242RHBR,IC DAC/AUDIO 32BIT 384K 32VQFN,DigiKey,https://www.digikey.ch/en/products/detail/texas-instruments/PCM5242RHBR/6571831
+U-018,1,U4,PCM1863DBT,Texas Instruments,PCM1863DBTR,IC ADC/AUDIO 24BIT 30TSSOP,DigiKey,https://www.digikey.ch/en/products/detail/texas-instruments/PCM1863DBTR/4809045
+U-022,1,U1,AT24CS32-STUM,Microchip Technology,AT24CS32-STUM-T,IC EEPROM 32KBIT I2C SOT23-5,DigiKey,https://www.digikey.ch/en/products/detail/microchip-technology/AT24CS32-STUM-T/4292103
+Y-005,1,X1,22.5792M,KYOCERA AVX,KC2016Z22.5792C1KX00,"CLOCK OSCILLATOR,2.0X1.6X0.8MM S",DigiKey,https://www.digikey.ch/en/products/detail/kyocera-avx/KC2016Z22-5792C1KX00/11610237
+Y-006,1,X2,24.576M,KYOCERA AVX,KC2016Z24.5760C1KX00,"CLOCK OSCILLATOR,2.0X1.6X0.8MM S",DigiKey,https://www.digikey.ch/en/products/detail/kyocera-avx/KC2016Z24-5760C1KX00/11610181

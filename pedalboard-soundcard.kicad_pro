@@ -703,8 +703,8 @@
           },
           {
             "group_by": false,
-            "label": "Supplier",
-            "name": "Supplier",
+            "label": "IPN",
+            "name": "IPN",
             "show": true
           },
           {
@@ -775,8 +775,8 @@
         },
         {
           "group_by": false,
-          "label": "Supplier",
-          "name": "Supplier",
+          "label": "IPN",
+          "name": "IPN",
           "show": true
         },
         {

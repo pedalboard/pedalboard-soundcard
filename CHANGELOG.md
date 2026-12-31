@@ -9,6 +9,8 @@
 
 - X1, X2: footprint for the Kyocera KC2016Z oscillators (2.0 x 1.6 mm)
 - U1: larger EEPROM (AT24CS32, 4 KB), so that the device tree overlay fits
+- Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
+- J1, J2, J3: pin headers instead of sockets, soldered to both boards
 
 ## 1.0.2 - KiCad 10 migration - 2026/04/22
 
