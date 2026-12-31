@@ -11,6 +11,7 @@
 *.bck
 *.kicad_pcb-bak
 *.kicad_sch-bak
+*.kicad_pro-bak
 *-backups
 *.kicad_prl
 *.sch-bak
@@ -38,6 +39,9 @@ bom/
 # Gerber export output
 out/
 
+# KiBot output
+generated/
+
 ### Vim ###
 # Swap
 [._]*.s[a-v][a-z]
@@ -60,9 +64,7 @@ tags
 
 # End of https://www.toptal.com/developers/gitignore/api/kicad,vim
 
-generated
-
-mise.local.toml
 .history/
+mise.local.toml
 site/.hugo_build.lock
 site/static/site/_vendor/
