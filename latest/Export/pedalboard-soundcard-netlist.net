@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-soundcard/pedalboard-soundcard/pedalboard-soundcard.kicad_sch")
-		(date "2026-12-31T01:38:12")
+		(date "2026-12-31T02:43:28")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "554f46c9")
+			(name "GIT_HASH") "1344f7ec")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 554f46c9")
+					(value "git hash: 1344f7ec")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 554f46c9")
+					(value "git hash: 1344f7ec")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "git hash: 554f46c9")
+					(value "git hash: 1344f7ec")
 				)
 				(comment
 					(number "4")

@@ -1,7 +1,7 @@
 KiBot installation checker
 
 Core:
-Linux:  7.0.0.1024 (Linux 1e30d1078d14 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux)
+Linux:  7.0.0.1024 (Linux 30ea23163331 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 GNU/Linux)
   /usr/bin/uname
 OS:     Ubuntu 26.04.1 LTS
 Arch:   x86_64
@@ -17,15 +17,15 @@ KiBot:  1.9.2
 
 Hardware:
 CPU
-  Model:          AMD EPYC 9V45 96-Core Processor
+  Model:          Intel(R) Xeon(R) 6973P-C
   Sockets:        1
   Physical cores: 2
   Logical CPUs:   4
-  Current freq:   4.20 GHz
-  Max freq:       unknown
+  Current freq:   2.17 GHz
+  Max freq:       2.60 GHz
 Memory
   RAM total:      15.6 GiB
-  RAM available:  14.2 GiB
+  RAM available:  13.9 GiB
   Swap total:     3.0 GiB
   Swap free:      3.0 GiB
 Disk

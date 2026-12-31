@@ -1,0 +1,20 @@
+Item,Qty,References,Value,Footprint,Mounting,IPN,Datasheet,Notes
+1,4,C21 C22 C25 C26,2n2,C_0805_2012Metric,SMD,C-012,https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf,
+2,2,C33 C34,10n_film,C_0805_2012Metric,SMD,C-021,https://industrial.panasonic.com/ww/products/pt/film-cap-electroequip/models/ECHU1C103JX5,
+3,9,C1 C11 C14 C16 C19 C20 C28 C29 C32,100n,C_0805_2012Metric,SMD,C-001,https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf,
+4,8,C13 C17 C18 C23 C24 C27 C30 C31,1u,C_0805_2012Metric,SMD,C-010,https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf,
+5,11,C2 C3 C4 C5 C6 C7 C8 C9 C10 C12 C15,10u,C_0805_2012Metric,SMD,C-003,https://www.samsungsem.com/resources/file/global/support/product_catalog/MLCC.pdf,
+6,2,D1 D2,LED_R,LED_0805_2012Metric,SMD,D-002,,
+7,2,J2 J3,Conn_02x03_Odd_Even,PinSocket_2x03_P2.54mm_Vertical,THT,J-019,https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=534206&DocType=Customer+Drawing&DocLang=English,"Pin header between the two boards, soldered to both"
+8,1,J1,RPi_GPIO,Pin_Header_Straight_2x20,THT,J-020,https://cdn-shop.adafruit.com/product-files/2222/00587.pdf,"Pin header between the two boards, soldered to both"
+9,10,R2 R3 R8 R12 R14 R15 R21 R22 R26 R27,100R,R_0805_2012Metric,SMD,R-009,https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf,
+10,4,R16 R17 R18 R19,470R,R_0805_2012Metric,SMD,R-011,https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf,
+11,3,R5 R6 R7,3K9,R_0805_2012Metric,SMD,R-012,https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf,
+12,5,R1 R20 R23 R24 R25,10K,R_0805_2012Metric,SMD,R-002,https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf,
+13,4,R4 R9 R11 R13,100K,R_0805_2012Metric,SMD,R-004,https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf,
+14,1,U1,AT24CS32-STUM,SOT-23-5,SMD,U-022,https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf,
+15,3,U2 U3 U5,NCP163,SOT-23-5,SMD,U-016,https://www.onsemi.com/pdf/datasheet/ncp163-d.pdf,
+16,1,U4,PCM1863DBT,TSSOP-30_4.4x7.8mm_P0.5mm,SMD,U-018,https://www.ti.com/lit/ds/symlink/pcm1863.pdf,
+17,1,U6,PCM5242RHBR,HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias,SMD,U-017,https://www.ti.com/lit/ds/symlink/pcm5242.pdf,
+18,1,X1,22.5792M,Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm,SMD,Y-005,https://media.digikey.com/pdf/Data%20Sheets/Kyocera%20International/Z_Series_X_Type.pdf,
+19,1,X2,24.576M,Oscillator_SMD_Kyocera_KC2016Z-4Pin_2.0x1.6mm,SMD,Y-006,https://media.digikey.com/pdf/Data%20Sheets/Kyocera%20International/Z_Series_X_Type.pdf,
