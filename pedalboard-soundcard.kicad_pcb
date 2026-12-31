@@ -133,8 +133,6 @@
 			(outputdirectory "meta/")
 		)
 	)
-	(property "GIT_HASH" "x")
-	(property "REVISION" "dev")
 	(footprint "pedalboard-soundcard:RPi_Hat_Mounting_Hole"
 		(locked yes)
 		(layer "F.Cu")
@@ -186,18 +184,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f1713582-1904-48e8-aa7c-072ebcfa4e53")
-			(effects
-				(font
-					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -346,18 +332,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8e00b701-be0e-474b-9391-31860d696d47")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/3d7a8fff-8e9f-42f2-a0d0-51d33d9c5dd3")
 		(sheetname "/")
@@ -498,18 +472,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8538fba9-b0de-47aa-b036-40c1d17b320b")
-			(effects
-				(font
-					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -658,18 +620,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "536b6e4a-12fa-45f8-8216-376b4b648f6d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/6aee72ce-2974-4385-9d6f-a8b1137b8365")
 		(sheetname "/")
@@ -808,18 +758,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" ""
-			(at 137 -25 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "659a5250-82ee-44a8-b843-8b3feefb2e7a")
-			(effects
-				(font
-					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1751,20 +1689,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f10a8a69-284c-4c9d-9e0f-4a3cd258c0d1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-012"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1777,6 +1701,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/13921b4e-31fc-4b4d-9622-9f068e3bef64")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -2040,20 +1965,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bb2a45c4-8899-4b91-94eb-8f6312956c7a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-002"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -2066,6 +1977,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/e79eae86-3f45-433c-b30b-fc00f5790616")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -2213,20 +2125,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B222KBANNNC/3886829"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "03e091a2-c00a-4026-a757-451bb06fc907")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-012"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -2239,6 +2137,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/59babc4f-134e-4d4c-b89d-d0d313683b29")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -2386,19 +2285,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/kyocera-avx/KC2016Z22-5792C1KX00/11610237"
-			(at 155.8 -7.7 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bde4fa1d-3ef0-4ef1-a55c-ac936c09de0d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Oscillator*Abracon*ASCO*1.6x1.2mm*")
 		(property "IPN" "Y-005"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -2411,6 +2297,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Oscillator*Abracon*ASCO*1.6x1.2mm*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/e99f99bb-ca58-42b7-82ea-81cda2608848")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -2751,20 +2638,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/NCP163ASN330T1G/9694661"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "35d108d9-c33c-4785-a855-35b256a15dc8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "SOT?23*")
 		(property "IPN" "U-016"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -2777,6 +2650,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/d29b30a4-87cb-4635-b370-3967b772251c")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -3168,20 +3042,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "95a3ac25-8c8b-455b-97cb-72a731e29946")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-011"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -3194,6 +3054,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/56d293ca-5edb-4fa5-9045-a9f08ace7b40")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -3341,20 +3202,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6858f12d-2f34-4972-9abd-844e87c8c452")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -3367,6 +3214,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/059048ab-21c3-4c40-b5a9-be254cb79452")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -3514,20 +3362,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "18d4f70a-4dde-4577-8991-cd4d57e4c770")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -3540,6 +3374,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/c797a244-a7e9-4e6d-a21a-013af1b5e5aa")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -3687,20 +3522,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b4ef2037-8b1f-460b-8be8-8ec745858c17")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -3713,6 +3534,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/5a925946-273e-4ed4-b913-3303eafbaa1a")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -3860,20 +3682,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "955cb046-67e8-458e-ad2e-72116ffd03c7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-012"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -3886,6 +3694,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/209b69f6-7b18-4d7f-adac-53283f6b8ad4")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -4033,15 +3842,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
+		(property "IPN" "R-012"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1ad04e30-b828-4fbb-bcfd-afdf1e664b27")
+			(uuid "597151f2-47f5-5d3f-8b38-9973ae5c58ff")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4194,19 +4002,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/kyocera-avx/KC2016Z24-5760C1KX00/11610181"
-			(at 162.075 -13.875 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ce8a634a-3174-4106-b8c4-4dfd77f8f41a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Oscillator*Abracon*ASCO*1.6x1.2mm*")
 		(property "IPN" "Y-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -4219,6 +4014,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Oscillator*Abracon*ASCO*1.6x1.2mm*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/511b06ac-a7e6-4739-90bc-0f0ce0715f01")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -4452,18 +4248,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 10.21 178.81 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eb49cbc0-5a5f-4a28-9907-e9b881f538c2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 0 0 270)
 			(unlocked yes)
@@ -4477,7 +4261,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(property "IPN" "D-002"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -4490,6 +4273,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/194c8580-193e-4903-ad01-6754ee79fd02")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -4688,20 +4472,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3d132196-f592-4673-85fb-28cfc9da7d15")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -4714,6 +4484,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/9feedaab-cf20-4b3f-a5ad-b9695dea4726")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -4861,20 +4632,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7cc8339b-8a2d-4b00-9117-13e3d2690914")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -4887,6 +4644,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/33babd8b-8807-4719-bdad-c3308e6d30b4")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -5034,20 +4792,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "65cd1c3f-8fda-4431-91e0-099d6f8db887")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -5060,6 +4804,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/5c647e90-b6e7-42d6-87a4-4aef25127785")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -5207,20 +4952,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e9b9d6fc-f417-4455-8283-7151270284a9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -5233,6 +4964,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/f7cf61d2-b0f1-4d36-beff-d57276d7135f")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -5380,20 +5112,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FG100K/1712614"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6da9d785-8bce-4174-a910-5c955fea98bc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-004"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -5406,6 +5124,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/22871e24-c44e-4838-b08c-fba2f3b07654")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -5553,20 +5272,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6b883c97-57fb-4370-b72c-13f81494bfc8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -5579,6 +5284,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/e92a31b2-4722-4cf1-892c-2f5f1916b52b")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -5833,20 +5539,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "17313150-2c57-4dbb-9130-764d588e0254")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -5859,6 +5551,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/814016b6-30a0-4fe0-a28f-ba1297ef7265")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -6113,20 +5806,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4d23c386-5561-4307-9d06-53f0cdb3dffd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -6139,6 +5818,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/0cc48d96-0ae9-45c2-b155-807ddd877355")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -6286,20 +5966,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dc3caf95-d6cd-439c-b4c5-3876dbf4a93c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-011"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -6312,6 +5978,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/15aac073-04e9-4fde-8f04-6b986867d843")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -6459,20 +6126,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b04e364b-5ebd-4d40-8c3c-5096ad425711")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6485,6 +6138,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/050818e2-f730-4028-9839-c354f73d6411")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -6632,20 +6286,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8aa1cc8b-ffc5-48f0-908f-145a8a91c701")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -6658,6 +6298,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/074be7a8-0adb-4697-8921-1dc2b9a3724b")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -6805,20 +6446,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "486e338c-ca85-41e1-a452-a5bb55c7d529")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6831,6 +6458,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/4ecf364c-1023-439e-82a6-a16a64e3eaf4")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -7607,20 +7235,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FG100K/1712614"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2e8910f5-b6eb-4fce-a4df-2f4c4de6d69b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-004"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -7633,6 +7247,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/4c96f278-60ca-4d83-a713-8e962e829e3e")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -7780,20 +7395,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B222KBANNNC/3886829"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c7c30400-7026-404b-a47e-c0059656acab")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-012"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -7806,6 +7407,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/ef35f0b9-01c0-4fdf-8c09-cea13aea1a8c")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -7953,20 +7555,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "15217240-8439-4794-9b72-52b4f56548f6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-002"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -7979,6 +7567,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/eb6ee2c3-ca2d-4f14-8435-e48900286ade")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -8126,20 +7715,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a2aa180e-b8a8-4993-8d57-2625ab3b4c72")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -8152,6 +7727,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/0abed817-771d-462a-93a7-220c26732313")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -8299,20 +7875,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "96456e68-ba2e-4b35-a96c-a49ea1b0e982")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -8325,6 +7887,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/2bb087a2-830d-4276-90a7-d4a464e1141d")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -8472,20 +8035,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7f4f5fdf-1128-4bd5-894d-2c7409e0e32a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -8498,6 +8047,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/806e47f8-4a25-42d9-aa93-d20908339017")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -9198,20 +8748,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "71064467-0c0f-41b7-8d29-bdd04ce4d500")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -9224,6 +8760,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/3b84c1e7-4201-4973-8ff8-1b6d1ebb8fa9")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -9371,20 +8908,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9a8cd88c-8f8a-4564-9f61-b1fcaa9a8a62")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -9397,6 +8920,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/9b41bea5-aad2-48ed-841e-d7d8294feb93")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -9544,20 +9068,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B222KBANNNC/3886829"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ef66f49c-2e83-4eae-b87c-626a4b73791a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-012"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -9570,6 +9080,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/504d6511-61b5-4e04-955f-17a62aaae3ab")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -9717,20 +9228,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e864fb6a-26a9-4074-85f7-6746a00fa723")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-002"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -9743,6 +9240,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/63002344-5731-4963-a360-25e297d98558")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -9890,20 +9388,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "82a7b725-c5db-4ee0-85ee-88914f03f39c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -9916,6 +9400,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/0baf855a-c51f-4b9c-9327-416e6c90755f")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -10179,18 +9664,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4daff623-1b6c-49d0-972c-e090fa64cd00")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 0 0 0)
 			(unlocked yes)
@@ -10204,7 +9677,6 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(property "IPN" "D-002"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10217,6 +9689,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/bcc66088-17e3-445d-a05b-2da91a2f8354")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -10415,19 +9888,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/PCM5242RHBR/6571831"
-			(at 186.027 -2.473 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9fb12f68-d662-476c-8f40-d05baad23d90")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "RHB32_3P45X3P45_TEX")
 		(property "IPN" "U-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -10440,6 +9900,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "RHB32_3P45X3P45_TEX")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/bfb98caa-78ae-4eed-bc46-dcd41c9b8795")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -11404,20 +10865,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/NCP163ASN330T1G/9694661"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ffa89334-c51a-442b-ba84-ba799ffd5fd4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "SOT?23*")
 		(property "IPN" "U-016"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -11430,6 +10877,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/1a8f434b-5bd7-4be9-a51d-1394d4751856")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -11821,20 +11269,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d7546841-5c90-411b-8a8b-b4172d6794d0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -11847,6 +11281,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/cf8ae2cf-1595-47b7-a1da-15247a85a4d6")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -11994,20 +11429,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0db8b6de-097a-4ac2-ad42-1945dd3d6453")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -12020,6 +11441,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/ba067675-3bca-4fbd-b97b-7fff38e7fefa")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -12443,20 +11865,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "447886b8-3094-46f6-86a5-2ffa53101f39")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -12469,6 +11877,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/51e471e3-5eb9-44ed-a7b3-33181f688962")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -12616,20 +12025,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "01b8b11b-68f1-42dd-a1dc-31cf455bbec3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -12642,6 +12037,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/2aa080cd-bb7e-4868-be14-05c506bea2bb")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -12791,20 +12187,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/panasonic-electronic-components/ECH-U1C103JX5/353645"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c8f0c530-7ab8-4b38-a24a-2be512ff7a69")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-021"
 			(at 0 0 0)
 			(unlocked yes)
@@ -12818,6 +12200,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/58cbd49f-ebe1-47f5-926f-faa53d96d3f2")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -12965,20 +12348,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bdecb34e-16a5-415e-88c4-5c232be28bba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -12991,6 +12360,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/0be225c3-519f-4509-98e7-0c8dac47eeeb")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -13138,20 +12508,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B222KBANNNC/3886829"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e9c4304a-dd09-481f-86a3-a382412ec677")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-012"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -13164,6 +12520,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/fa3866c3-6055-4330-adff-1523b1a28a61")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -13311,20 +12668,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80974623-6f64-47c8-91af-0575c6ed9623")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -13337,6 +12680,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/9ba9a3da-3675-482c-86d1-469a5a802b1f")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -13484,20 +12828,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6bf795e0-a39c-4d7e-b855-7f303256fd8d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -13510,6 +12840,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/b453b478-9645-4803-9179-629224ed8500")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -13880,20 +13211,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80c678f4-4203-4631-9161-81d102e51158")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-011"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -13906,6 +13223,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/df361f6d-c07a-454e-8b45-de7a44e4973e")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -14053,20 +13371,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "83f4e23e-6e81-4306-9c09-bc60283b49e1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -14079,6 +13383,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/2c141b83-5800-4fa2-a530-1850490a8d75")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -14855,20 +14160,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/texas-instruments/PCM1863DBT/4895616"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7b31eeb9-fb06-4979-8dcd-25ba8798b66d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "DBT30_TEX DBT30_TEX-M DBT30_TEX-L")
 		(property "IPN" "U-018"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -14881,6 +14172,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "DBT30_TEX DBT30_TEX-M DBT30_TEX-L")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/45e6f218-49d7-48da-b0a2-680318bea049")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -15475,20 +14767,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/NCP163ASN330T1G/9694661"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "23c4a41f-b434-4bfa-884b-617e501fb1ac")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "SOT?23*")
 		(property "IPN" "U-016"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -15501,6 +14779,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/1baa50b9-899d-427f-aae6-bdc4482d88aa")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -15892,20 +15171,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a0b4ea02-ca4c-470e-ae90-773a383e2ad2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -15918,6 +15183,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/1349362b-02bc-4368-93a2-7ccb14d35421")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -16065,20 +15331,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ebe7f4fb-db65-46be-b57f-1d91da86c8cd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -16091,6 +15343,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/ea019a98-5c72-4254-aaf4-0e3dde920320")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -16240,20 +15493,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/panasonic-electronic-components/ECH-U1C103JX5/353645"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "60e3eda4-b13e-403c-a8c6-91644ae5cca1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-021"
 			(at 0 0 180)
 			(unlocked yes)
@@ -16267,6 +15506,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/0d97c248-f7e1-4dc6-9690-9f6e71cacb97")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -16414,20 +15654,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3e5d7ef8-6176-4aa4-a620-5dcce3534f7b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -16440,6 +15666,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/9b97e6ff-d385-457c-ba8e-cb9de6c1cbd7")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -16587,20 +15814,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7c5332bb-864f-4137-8c72-a583419c0f6a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -16613,6 +15826,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/55b452ef-a270-4330-b9a9-71257162539f")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -16760,20 +15974,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8ac788bf-08ad-47f5-893e-14e2868202cd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -16786,6 +15986,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/05bc0029-f274-4224-9ad0-e5f36c044e7c")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -16933,20 +16134,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT470R/1760300"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2800997a-8a7d-4f08-9826-846d1cdd218a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-011"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -16959,6 +16146,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/c00a554c-f1a6-4c2e-bfea-5166dea64688")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -17106,20 +16294,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "98466828-1f66-429e-ad89-18770915d154")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-002"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -17132,6 +16306,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/f4ac650b-3877-43d3-be2b-6543bcf379ad")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -17279,20 +16454,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2727b1b-cb0d-4b49-97de-4c80e253f1b2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17305,6 +16466,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b6ccb16f-1e35-4797-b978-cc705b3841a6")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -17452,20 +16614,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/stackpole-electronics-inc/RNCP0805FTD10K0/2240262"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "59ae1aae-5634-4970-9ddb-1c452dcebb5a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-002"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -17478,6 +16626,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/4db425ab-fce0-40f3-9e2b-1b7ff71550de")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")
@@ -17625,20 +16774,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FG100K/1712614"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "db9d4797-04aa-4ef2-8204-48d427266ddb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-004"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17651,6 +16786,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/0ffa664d-4284-4874-b4b0-9430e456a20d")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -17798,20 +16934,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "338704ca-c235-49c4-8bdd-06a7720e5bbb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17824,6 +16946,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/0cfd6e53-294e-406d-9968-9bade520adf6")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -18087,20 +17210,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "79600817-d521-445c-a304-8f49b517fb15")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-012"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -18113,6 +17222,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/d9be8173-b9f0-4b07-b314-469d516f12c8")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -18260,20 +17370,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2dcfaa38-2c76-47c0-9cfb-d6705b31a71d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-009"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -18286,6 +17382,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/82097c8e-0121-4fe4-9652-ad6f9c70a6ff")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -18433,20 +17530,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "be45f1b9-250e-40b2-835c-b7a614dba0e0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-001"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -18459,6 +17542,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/bbb06db6-dbbf-4d20-9a6a-4d42928838e1")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -18606,20 +17690,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "aec4b5bf-93f3-4af0-8379-2b30f00c9a9c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-003"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -18632,6 +17702,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/04761ef6-ad0f-4b3b-8085-6bae95ca5556")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -18779,20 +17850,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FG100K/1712614"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "da939b48-ec4f-4229-bb61-18f472928d5e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-004"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -18805,6 +17862,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/4729cdc4-fcc0-4e2d-b4ab-00ed817c06f4")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -18952,20 +18010,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS32-STUM-T/4292103"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6d58d59a-ad57-4b27-8735-71264712f7e1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "SOT?23*")
 		(property "IPN" "U-022"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -18978,6 +18022,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/e6be3607-5635-470c-9a9f-49708c6f2d4d")
 		(sheetname "/")
 		(sheetfile "pedalboard-soundcard.kicad_sch")
@@ -19369,20 +18414,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3f3f4262-fc04-4ceb-b97e-c541c9263307")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-010"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -19395,6 +18426,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/0b25417b-3f35-46ab-9aee-b1678551672f")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -19545,20 +18577,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at -30.24 156.92 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "db47e27e-3dab-40e3-b682-c21d45ffb3e0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
 		(property "Notes" "No socket: soldered to the pin header of the main board"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -19571,6 +18589,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/7494c0d8-b421-47d6-807b-2365bb2b2e5f/b1666628-32df-4688-a0d7-d4f3e3e98799")
 		(sheetname "/ADC/")
 		(sheetfile "adc.kicad_sch")
@@ -19898,20 +18917,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 215.3 178.8 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "30b56868-59c0-42cc-900d-d976267c4b15")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
 		(property "Notes" "No socket: soldered to the pin header of the main board"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -19924,6 +18929,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/c0100554-f979-4e8d-b08c-e48cc1e12bdc/c4cca5b2-e632-43af-b27a-67589f3cdff0")
 		(sheetname "/DAC/")
 		(sheetfile "dac.kicad_sch")

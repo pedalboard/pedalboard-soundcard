@@ -4374,17 +4374,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 144.78 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-003"
 			(at 144.78 63.5 0)
 			(hide yes)
@@ -4484,17 +4473,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 26.67 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "pedalboard-soundcard"
 				(path "/257597c6-fbef-4478-b0f4-968f2d6f1866"
@@ -4560,17 +4538,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 254 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 254 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4679,17 +4646,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 163.83 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-003"
 			(at 163.83 63.5 0)
 			(hide yes)
@@ -4776,17 +4732,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 82.55 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
 			(at 82.55 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4896,17 +4841,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 45.72 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "pedalboard-soundcard"
 				(path "/257597c6-fbef-4478-b0f4-968f2d6f1866"
@@ -4970,17 +4904,6 @@
 			)
 		)
 		(property "Description" "250mA low-noise LDO, 2.2V-5.5V input, 3.3V output, SOT-23-5"
-			(at 245.11 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/NCP163ASN330T1G/9694661"
 			(at 245.11 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5096,17 +5019,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/NCP163ASN330T1G/9694661"
-			(at 198.12 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "U-016"
 			(at 198.12 58.42 0)
 			(hide yes)
@@ -5202,17 +5114,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
 			(at 62.23 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5400,17 +5301,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 45.72 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "pedalboard-soundcard"
 				(path "/257597c6-fbef-4478-b0f4-968f2d6f1866"
@@ -5476,17 +5366,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 207.01 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
 			(at 207.01 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5980,17 +5859,6 @@
 				)
 			)
 		)
-		(property "Supplier" ""
-			(at 26.67 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "pedalboard-soundcard"
 				(path "/257597c6-fbef-4478-b0f4-968f2d6f1866"
@@ -6303,17 +6171,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT100R/1760711"
-			(at 85.09 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "R-009"
 			(at 85.09 74.93 0)
 			(hide yes)
@@ -6410,7 +6267,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
+		(property "IPN" "R-012"
 			(at 82.55 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6973,17 +6830,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 234.95 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-003"
 			(at 234.95 63.5 0)
 			(hide yes)
@@ -7249,17 +7095,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/samsung-electro-mechanics/CL21A106KAYNNNE/3888549"
-			(at 187.96 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "C-003"
 			(at 187.96 63.5 0)
 			(hide yes)
@@ -7432,17 +7267,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/onsemi/NCP163ASN330T1G/9694661"
-			(at 154.94 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "U-016"
 			(at 154.94 58.42 0)
 			(hide yes)
@@ -7538,17 +7362,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 55.88 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/stackpole-electronics-inc/RMCF0805FT3K90/1760599"
 			(at 55.88 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7657,17 +7470,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/microchip-technology/AT24CS32-STUM-T/4292103"
-			(at 44.45 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "IPN" "U-022"
 			(at 44.45 120.65 0)
 			(hide yes)
@@ -7765,17 +7567,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 31.75 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 31.75 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7947,17 +7738,6 @@
 			)
 		)
 		(property "Description" ""
-			(at 29.21 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
 			(at 29.21 26.67 0)
 			(hide yes)
 			(show_name no)
