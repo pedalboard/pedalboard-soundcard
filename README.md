@@ -61,8 +61,10 @@ make test
 ## Acknowledgements
 
 Based on Dave Vandenbout's [RPi Hat Template](https://github.com/devbisme/RPi_Hat_Template).
-Schematics derived from Jośe Fernando Moyano's [ZynADC](https://github.com/zynthian/zynthian-hw/tree/master/ZynADAC) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
+The schematics are an edited version of [ZynADAC](https://github.com/zynthian/zynthian-hw/tree/master/ZynADAC) by José Fernando Moyano, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Main changes: film capacitors at the ADC inputs, jumpers in the ground path of the output filters, a larger EEPROM and other connectors. The board layout is our own.
 
 ## License
 
-[![License](https://img.shields.io/badge/License-CERN--OHL--P--2.0-green)](LICENSE.txt)
+[![License](https://img.shields.io/badge/License-CC_BY--SA_4.0-green)](LICENSE.txt)
+
+CC BY-SA 4.0, like ZynADAC: you may share, change and sell the design, if you name the sources and share changed versions under the same license.

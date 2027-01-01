@@ -7,6 +7,7 @@
 
 ## Unreleased
 
+- License changed from CERN-OHL-P-2.0 to CC BY-SA 4.0, as required by ZynADAC, which the schematics are based on
 - X1, X2: footprint for the Kyocera KC2016Z oscillators (2.0 x 1.6 mm)
 - U1: larger EEPROM (AT24CS32, 4 KB), so that the device tree overlay fits
 - Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv

@@ -10,7 +10,7 @@ params:
   projectName: "Open Pedalboard — Soundcard"
   description: "I²S audio codec HAT for Raspberry Pi — ADC + DAC for guitar pedalboard effects processing"
   repoURL: "https://github.com/pedalboard/pedalboard-soundcard"
-  license: "CERN-OHL-P-2.0"
+  license: "CC-BY-SA-4.0"
   version: "main"
   renders: []
   downloads: []
