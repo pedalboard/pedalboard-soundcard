@@ -199,7 +199,7 @@
 		(uuid "3558ecf5-3e51-4228-a2a1-5e173256cd60")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm.step"
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_2016-4Pin_2.0x1.6mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

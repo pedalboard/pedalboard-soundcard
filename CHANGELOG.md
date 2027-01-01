@@ -13,6 +13,7 @@
 - J1, J2, J3: pin headers instead of sockets, soldered to both boards
 - The build generates the files for assembly quotes (positions, parts list, assembly drawings)
 - Solder paste layers are in the zip files for the board makers
+- 3D models come from the KiCad 10 library, missing models are fixed
 
 ## 1.0.2 - KiCad 10 migration - 2026/04/22
 

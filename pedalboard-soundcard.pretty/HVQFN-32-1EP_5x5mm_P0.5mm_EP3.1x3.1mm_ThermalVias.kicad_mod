@@ -776,7 +776,7 @@
 		(uuid "89e8cc5c-8be9-48de-b4ff-16383cfa3a18")
 	)
 	(embedded_fonts no)
-	(model "${KICAD6_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -785,17 +785,6 @@
 		)
 		(rotate
 			(xyz 0 0 0)
-		)
-	)
-	(model "${KIPRJMOD}/3d-models/EFM8BB31F32G-A-QFN32.STEP"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 0 0)
 		)
 	)
 )
